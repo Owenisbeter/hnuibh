@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Example Game",
+    "thumbnail": "https://via.placeholder.com/150",
+    "url": "https://example.com/game-link",
+    "category": "Action"
+  },
+  {
+    "title": "Space Shooter",
+    "thumbnail": "https://via.placeholder.com/150",
+    "url": "https://example.com/space-game",
+    "category": "Arcade"
+  }
+]
